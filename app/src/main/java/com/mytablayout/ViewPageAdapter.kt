@@ -11,7 +11,7 @@ class ViewPageAdapter(fragment: Fragment ): FragmentStateAdapter(fragment) {
         return when(position) {
             0 -> OnePageFragment()
             1 -> TwoPageFragment()
-            3 -> ThreePageFragment()
+            2 -> ThreePageFragment()
             else -> throw IndexOutOfBoundsException()
         }
     }
